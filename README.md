@@ -63,7 +63,7 @@ This linear classifier flattens each image into 3,072 pixel features and learns 
 
 kNN stores training examples and classifies an image by voting among the most similar stored images after resizing and flattening.
 
-- **k = 7:** number of neighbors used for voting.
+- **k = 9:** number of neighbors used for voting.
 - **Image size = 32:** images are resized to 32 x 32 before flattening.
 - **n_jobs = -1:** use available parallel workers for neighbor searches. Other neighbor and distance settings use scikit-learn defaults.
 
